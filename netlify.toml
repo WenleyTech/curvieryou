@@ -1,0 +1,39 @@
+[build]
+  publish = "."
+
+# Send alias domains to the main site (add each one as a domain alias in Netlify first)
+[[redirects]]
+  from = "https://www.shopcurvieryou.com/*"
+  to = "https://shopcurvieryou.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://curvieryou.co/*"
+  to = "https://shopcurvieryou.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.curvieryou.co/*"
+  to = "https://shopcurvieryou.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://curvier-you.com/*"
+  to = "https://shopcurvieryou.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.curvier-you.com/*"
+  to = "https://shopcurvieryou.com/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
