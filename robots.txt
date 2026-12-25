@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /thanks/
+Disallow: /wholesale-thanks/
+Sitemap: https://shopcurvieryou.com/sitemap.xml
